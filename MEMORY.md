@@ -1,0 +1,12 @@
+- [大麦抢票项目](damai-ticket-project.md) — 桌面GUI/手机Web/云服务器部署完整方案，待购买阿里云轻量服务器后部署
+- [大麦API逆向方案](damai-api-reverse-approach.md) — 终极方案C：逆向mtop网关签名，HTTPS直连下单，100+并发
+- 用户选择的方案优先级: 先做A(轻量优化)，再做B(云服务器)，最后C(API逆向)
+- 当前执行阶段: 方案A — 轻量优化（NTP同步/DNS预解析/TCP预连接/补偿触发/多坐标并发/进程清理）
+- [场地设计图项目](site-plan-design.md) — 多层住宅楼场地设计图课程作业，西南地区坡地6F一梯两户，含SVG场地图+管线工程说明书
+- [stop-slop自动触发](stop-slop-auto-trigger.md) — 文本编辑任务时自动加载stop-slop技能，消除AI套话和预测性写作模式
+- [文件存储偏好](file-storage-preference.md) — 项目文件统一存E盘，C盘不放项目，桌面仅保留快捷方式
+- [Blender山区公路模型](blender-mountain-road.md) — 三级公路200m精细模型 v8，含两级边坡/挡土墙/护栏/标线，Blender 5.1.2 bpy
+- [CLI-Anything使用规则](cli-anything-usage-rule.md) — 涉及可启用CLI-Anything的项目任务前，必须先询问用户是否启用并说明效果
+- [PPT制作HTML预览工作流](ppt-html-preview-workflow.md) — 先HTML预览样式，用户确认后再转pptx，避免反复生成
+- [CFG桩地基处理课程设计](cfg-pile-foundation-design.md) — 体育中心体育馆区筏板基础，φ400 CFG桩925根，含完整计算书+施工顺序+质量检验
+- [道路勘察设计课程设计工作流](road-design-workflow-template.md) — 为新学号生成全套成果的标准模板，含参数公式/17文件清单/COM绘图/常见陷阱
